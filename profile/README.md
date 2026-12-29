@@ -13,9 +13,9 @@
 | [파이썬으로 만드는 머신비전 검사 AI](https://github.com/insightlabs-books/machine-vision) | 규칙 검사에서 딥러닝까지, 검사기 하나를 끝까지 키우기 |
 | [파이썬으로 푸는 알고리즘과 코딩 테스트 1·2](https://github.com/insightlabs-books/algorithm) | 느린 풀이에서 출발해 한 걸음씩 고치는 171문제 |
 | [메모리 도면으로 배우는 C](https://github.com/insightlabs-books/c-memory) | 직접 재고, 그리고, 조립하는 첫 C 프로그래밍 |
-| [이 모델, 써도 될까?](https://github.com/insightlabs-books/machine-learning) | 프로젝트로 배우는 머신러닝 |
+| [프로젝트로 배우는 머신러닝](https://github.com/insightlabs-books/machine-learning) | 이 모델, 써도 될까? |
 | [손으로 먼저 하는 데이터베이스](https://github.com/insightlabs-books/mysql) | MySQL로 배우는 완전 기초 |
 | [제조 현장의 AI 에이전트 만들기](https://github.com/insightlabs-books/manufacturing-ai-agent) | 알람 기록 한 개에서 내 현장의 시험 운전까지 |
 | [바이브코딩 개념 사전](https://github.com/insightlabs-books/vibe-coding-dictionary) | 서버, 데이터베이스, 깃허브가 언제 필요한지 정하는 책 |
 | [C++ Programming](https://github.com/insightlabs-books/cpp) | C 다음에 배우는 C++, 왜 필요한지부터 |
-| [인공지능 (AI Through Games)](https://github.com/insightlabs-books/ai-through-games) | 작게 만들어 보며 배우는 인공지능의 속 |
+| [게임으로 배우는 인공지능](https://github.com/insightlabs-books/ai-through-games) | 작게 만들어 보며 배우는 인공지능의 속 |
